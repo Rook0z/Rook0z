@@ -8,7 +8,7 @@ I’m building [RookLab](https://rooklab.online/), an independent software studi
 
 | Project | What it does |
 | --- | --- |
-| [HyperWatch](https://github.com/Rook0z/HyperWatch) | Monitors Hyperliquid wallets and market data in real time, filters duplicate events and sends alerts. |
+| [HyperWatch](https://github.com/RookLab-dev/HyperWatch) | Monitors Hyperliquid wallets and market data in real time, filters duplicate events and sends alerts. |
 | [Hyper-Engine](https://github.com/RookLab-dev/Hyper-Engine-) | Backtests trading strategies on historical market data and compares their performance before paper trading. |
 | [VaultSentinel](https://github.com/RookLab-dev/Vault-Sentinel) | Checks how changes in price affect a proposed DeFi action and records the decision for review. Built for Hedera testnet. |
 
